@@ -29,6 +29,11 @@ Patch0:		add-libeet.patch
 Patch1:		fix-include-paths.patch
 Group:		Graphical desktop/Enlightenment
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	doxygen
 BuildRequires:	pkgconfig(edje)
 BuildRequires:	pkgconfig(embryo)
