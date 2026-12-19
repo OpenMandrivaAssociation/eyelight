@@ -20,7 +20,7 @@
 Summary:	Eyelight is a simple EFL based presentation tool
 Name:		eyelight
 Version:	0.5.0
-Release:	0.%{svnrev}.3
+Release:	0.%{svnrev}.4
 License:	GPLv2.1
 URL:		https://enlightenment.org/
 Source0: 	%{name}-%{version}.%{svnrev}.tar.xz
